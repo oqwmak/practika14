@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queen of Beauty - Маникюрный салон премиум-класса</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-crown me-2"></i>
+                Queen of Beauty
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Услуги</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#masters">Мастера</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Галерея</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Отзывы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn-book" href="#booking">Записаться онлайн</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-3 fw-bold mb-4">Королевский уход для ваших ногтей</h1>
+                    <p class="lead mb-4">Профессиональный маникюр и педикюр от лучших мастеров. Подарите своим рукам королевскую заботу в салоне Queen of Beauty!</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#booking" class="btn btn-primary btn-lg">
+                            <i class="fas fa-calendar-plus me-2"></i>Записаться онлайн
+                        </a>
+                        <a href="#services" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-spa me-2"></i>Наши услуги
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-image mt-5 mt-lg-0">
+                        <i class="fas fa-crown fa-10x text-white opacity-25"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section py-4">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3">
+                    <div class="counter" data-target="5000">0</div>
+                    <p>Довольных клиентов</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="counter" data-target="3">0</div>
+                    <p>Года опыта</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="counter" data-target="100">0</div>
+                    <p>Видов дизайна</p>
+                </div>
+                <div class="col-md-3">
+                    <div class="counter" data-target="15">0</div>
+                    <p>Профессиональных мастеров</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="display-5 fw-bold section-title">Почему выбирают нас</h2>
+                    <p class="lead">Мы создаем не просто маникюр, а произведение искусства</p>
+                </div>
+            </div>
+            <div class="row g-4" id="features-container">
+                <!-- Features will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="display-5 fw-bold section-title">Наши услуги</h2>
+                    <p class="lead">Широкий спектр услуг для вашей красоты и ухода</p>
+                </div>
+            </div>
+            <div class="row g-4" id="services-container">
+                <!-- Services will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Masters Section -->
+    <section id="masters" class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="display-5 fw-bold section-title">Наши мастера</h2>
+                    <p class="lead">Профессионалы с любовью к своему делу</p>
+                </div>
+            </div>
+            <div class="row g-4" id="masters-container">
+                <!-- Masters will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="display-5 fw-bold section-title">Наши работы</h2>
+                    <p class="lead">Вдохновляйтесь идеями для вашего следующего маникюра</p>
+                </div>
+            </div>
+            <div class="row g-3" id="gallery-container">
+                <!-- Gallery items will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col">
+                    <h2 class="display-5 fw-bold section-title">Отзывы клиентов</h2>
+                    <p class="lead">Что говорят о нас наши клиенты</p>
+                </div>
+            </div>
+            <div class="row g-4" id="reviews-container">
+                <!-- Reviews will be loaded from JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-5 booking-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="booking-card p-4 p-md-5">
+                        <div class="text-center mb-5">
+                            <h1 class="display-5 fw-bold text-primary">Онлайн запись</h1>
+                            <p class="lead">Выберите услугу, мастера и удобное время</p>
+                        </div>
+
+                        <form id="bookingForm">
+                            <div class="row g-4">
+                                <div class="col-12">
+                                    <h4 class="mb-3 text-dark">Ваши данные</h4>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Имя *</label>
+                                    <input type="text" class="form-control form-control-lg" id="clientName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Телефон *</label>
+                                    <input type="tel" class="form-control form-control-lg" id="clientPhone" required>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control form-control-lg" id="clientEmail">
+                                </div>
+
+                                <div class="col-12">
+                                    <h4 class="mb-3 text-dark">Выбор услуги</h4>
+                                    <select class="form-select form-select-lg" id="serviceType" required>
+                                        <option value="">Выберите услугу</option>
+                                        <!-- Options will be loaded from JSON -->
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <h4 class="mb-3 text-dark">Выбор мастера</h4>
+                                    <select class="form-select form-select-lg" id="master" required>
+                                        <option value="">Выберите мастера</option>
+                                        <!-- Options will be loaded from JSON -->
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <h4 class="mb-3 text-dark">Дата и время</h4>
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label">Дата *</label>
+                                            <input type="date" class="form-control form-control-lg" id="appointmentDate" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label">Время *</label>
+                                            <select class="form-select form-select-lg" id="appointmentTime" required>
+                                                <option value="">Выберите время</option>
+                                                <option value="09:00">09:00</option>
+                                                <option value="09:30">09:30</option>
+                                                <option value="10:00">10:00</option>
+                                                <option value="10:30">10:30</option>
+                                                <option value="11:00">11:00</option>
+                                                <option value="11:30">11:30</option>
+                                                <option value="12:00">12:00</option>
+                                                <option value="12:30">12:30</option>
+                                                <option value="13:00">13:00</option>
+                                                <option value="13:30">13:30</option>
+                                                <option value="14:00">14:00</option>
+                                                <option value="14:30">14:30</option>
+                                                <option value="15:00">15:00</option>
+                                                <option value="15:30">15:30</option>
+                                                <option value="16:00">16:00</option>
+                                                <option value="16:30">16:30</option>
+                                                <option value="17:00">17:00</option>
+                                                <option value="17:30">17:30</option>
+                                                <option value="18:00">18:00</option>
+                                                <option value="18:30">18:30</option>
+                                                <option value="19:00">19:00</option>
+                                                <option value="19:30">19:30</option>
+                                                <option value="20:00">20:00</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label">Дополнительные пожелания</label>
+                                    <textarea class="form-control" id="notes" rows="3" placeholder="Ваши пожелания или комментарии..."></textarea>
+                                </div>
+
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5" id="submitBtn">
+                                        <i class="fas fa-paper-plane me-2"></i>Записаться
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="fas fa-crown me-2"></i>Queen of Beauty</h5>
+                    <p>Создаем красоту и уверенность в каждой детали. Профессиональный уход за ногтями в атмосфере роскоши и комфорта.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакты</h5>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>г. Москва, ул. Красивая, 123</p>
+                    <p><i class="fas fa-phone me-2"></i>+7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@queenbeauty.ru</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Часы работы</h5>
+                    <p>Пн-Пт: 9:00 - 21:00</p>
+                    <p>Сб-Вс: 10:00 - 20:00</p>
+                    <div class="mt-4">
+                        <a href="#booking" class="btn btn-outline-light">
+                            <i class="fas fa-calendar-alt me-2"></i>Записаться онлайн
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 Queen of Beauty. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
